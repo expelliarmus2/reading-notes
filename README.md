@@ -11,7 +11,8 @@
 
 ```
 reading-notes/
-├── README.md              # 规则 + 主清单
+├── README.md              # 规则说明
+├── papers.md              # 主清单（唯一权威，按标题 A–Z）
 ├── index-by-keyword.md    # 按关键字分组的索引
 ├── templates/
 │   └── paper-note.md      # 可选笔记模板
@@ -21,35 +22,31 @@ reading-notes/
 
 ## 主清单规则
 
-1. 按标题字母顺序 **A→Z** 排列，忽略大小写与标点。
-2. 标题写论文**官方原题**，不翻译、不缩写，副标题保留。
-3. 一行一篇，字段：序号、标题、一句话总结、关键字、年份、DOI/arXiv、笔记（可选）、状态（想读 / 在读 / 已读）。
-4. 表格里不放图。
+1. **主清单在 [papers.md](papers.md)**：每篇论文一个小节，小节标题用论文标题，标题和一句话总结占整行空间，其余字段以列表形式存放。
+2. 按标题字母顺序 **A→Z** 排列，忽略大小写与标点；新论文插到正确位置后重新编号。
+3. 标题写论文**官方原题**，不翻译、不缩写，副标题保留。
+4. 每个小节字段：序号、标题（小节标题）、一句话总结、关键字、年份、DOI/arXiv、笔记（可选）、状态（想读 / 在读 / 已读）。
+5. 清单里不放图。
 
 ## 主清单
 
-| # | Title (A–Z) | One-line Summary | Keywords | Year | DOI / arXiv | Note | Status |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Example Paper Title: A Placeholder Subtitle | 一句话总结占位符：这篇论文研究的问题、方法和结论。 | 关键字一、关键字二 | 20XX | 10.XXXX/placeholder | [notes/20xx-example-paper-title.md](notes/20xx-example-paper-title.md) | 在读 |
-| 2 | When Knowledge Is Not Free: Cost-Aware Evidence Selection in Retrieval-Augmented Generation | 提出 cost-aware RAG 设定：检索到的证据有访问成本分层，需在证据预算内选择；静态选择器不稳定，智能体式自适应选择更有前景。 | 检索增强生成、证据选择、成本感知、智能体 | 2026 | arXiv:2606.02245 |  | 在读 |
-
-> 第一行是**占位符示例**，添加真实文献时替换或删除即可；其余行均为真实登记。
+→ 见 [papers.md](papers.md)
 
 ## 防重复（最重要）
 
-1. **加之前先搜**：用仓库搜索或 `Ctrl+F` 搜标题关键词、DOI / arXiv ID，确认没人登记过再新增。
-2. **同一篇以 DOI / arXiv ID 为准**：ID 相同就是同一篇，更新已有那一行，不要新加。
+1. **加之前先搜**：用仓库搜索或 `Ctrl+F` 搜标题关键词、DOI / arXiv ID（在主清单 [papers.md](papers.md) 里搜），确认没人登记过再新增。
+2. **同一篇以 DOI / arXiv ID 为准**：ID 相同就是同一篇，更新已有那一小节，不要新开一节。
 
 ## 协作
 
 - **想读先开 Issue**：标题写 `[想读] 论文标题`，附 DOI 和一句话说明，避免撞车。
 - **改动走 PR**：开分支提交，至少一人 review 后合并。
-- **合并后确认**：主清单和 `index-by-keyword.md` 两处都更新了。
+- **合并后确认**：`papers.md` 和 `index-by-keyword.md` 两处都更新了。
 - **提交信息前缀**：`add:` / `update:` / `fix:` / `chore:`。
 
 ## 其他
 
-- 关键字用顿号分隔，主表 `Keywords` 列与 `index-by-keyword.md` 保持一致。
+- 关键字用顿号分隔，`papers.md` 的关键字与 `index-by-keyword.md` 保持一致。
 - PDF 不入库，需要时在笔记里放外部链接。
 - 核心图压到 ≤100KB 放 `assets/`，用相对路径引用。
 - 笔记文件名：全小写连字符，`年份-短标题.md`。
