@@ -6,12 +6,20 @@
 - 条目格式：`- [标题](notes/xxx.md) — 一句话总结`；**没有笔记时链接留空**：`- 标题 — 一句话总结`。
 - 组内条目与主表 `Keywords` 列保持一致。
 
-## 示例分组一（占位符）
+## 检索增强生成
 
-- Example Paper Title: A Placeholder Subtitle — 一句话总结占位符：这篇论文研究的问题、方法和结论。
+- When Knowledge Is Not Free: Cost-Aware Evidence Selection in Retrieval-Augmented Generation — 提出 cost-aware RAG 设定：检索到的证据有访问成本分层，需在证据预算内选择；静态选择器不稳定，智能体式自适应选择更有前景。
 
-## 示例分组二（占位符）
+## 证据选择
 
-- [Example Paper Title: A Placeholder Subtitle](notes/20xx-example-paper-title.md) — 一句话总结占位符：这篇论文研究的问题、方法和结论。
+- When Knowledge Is Not Free: Cost-Aware Evidence Selection in Retrieval-Augmented Generation — 提出 cost-aware RAG 设定：检索到的证据有访问成本分层，需在证据预算内选择；静态选择器不稳定，智能体式自适应选择更有前景。
 
-> 以上两组为格式示例，使用前替换为真实关键字。同一篇论文可以出现在多个分组下。
+## 成本感知
+
+- When Knowledge Is Not Free: Cost-Aware Evidence Selection in Retrieval-Augmented Generation — 提出 cost-aware RAG 设定：检索到的证据有访问成本分层，需在证据预算内选择；静态选择器不稳定，智能体式自适应选择更有前景。
+
+## 智能体
+
+- When Knowledge Is Not Free: Cost-Aware Evidence Selection in Retrieval-Augmented Generation — 提出 cost-aware RAG 设定：检索到的证据有访问成本分层，需在证据预算内选择；静态选择器不稳定，智能体式自适应选择更有前景。
+
+> 以上条目的总结与主表 `One-line Summary` 一致；笔记暂缺，链接留空。同一篇论文可出现在多个关键字分组下。

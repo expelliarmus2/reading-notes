@@ -31,8 +31,9 @@ reading-notes/
 | # | Title (A–Z) | One-line Summary | Keywords | Year | DOI / arXiv | Note | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Example Paper Title: A Placeholder Subtitle | 一句话总结占位符：这篇论文研究的问题、方法和结论。 | 关键字一、关键字二 | 20XX | 10.XXXX/placeholder | [notes/20xx-example-paper-title.md](notes/20xx-example-paper-title.md) | 在读 |
+| 2 | When Knowledge Is Not Free: Cost-Aware Evidence Selection in Retrieval-Augmented Generation | 提出 cost-aware RAG 设定：检索到的证据有访问成本分层，需在证据预算内选择；静态选择器不稳定，智能体式自适应选择更有前景。 | 检索增强生成、证据选择、成本感知、智能体 | 2026 | arXiv:2606.02245 |  | 在读 |
 
-> 上面第一行是**占位符示例**，添加真实文献时替换或删除即可。
+> 第一行是**占位符示例**，添加真实文献时替换或删除即可；其余行均为真实登记。
 
 ## 防重复（最重要）
 
