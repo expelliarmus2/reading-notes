@@ -35,7 +35,7 @@
 ## 3. When Knowledge Is Not Free: Cost-Aware Evidence Selection in Retrieval-Augmented Generation
 
 - **单位**：（待补）
-- **一句话总结**：提出 cost-aware RAG 设定：检索到的证据有访问成本分层，需在证据预算内选择；静态选择器不稳定，智能体式自适应选择更有前景。
+- **一句话总结**：提出 cost-aware RAG 设定：检索到的证据有访问成本分层，需在证据预算内选择；静态选择器不稳定，智能体式自适应选择更有前景。**这里的成本是否可以是负载，然后通过这种方案进行cost-aware的调用不同的检索接口。**
 - **关键字**：检索增强生成、证据选择、成本感知、智能体
 - **年份**：2026
 - **DOI / arXiv**：arXiv:2606.02245
